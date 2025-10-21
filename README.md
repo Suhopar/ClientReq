@@ -1,6 +1,5 @@
---- CZ
 
-# ClientReq API
+# ClientReq API - CZ
 REST API pro správu klientských požadavků  
 (.NET 9 + EF Core + SQL Server + Docker)
 
@@ -12,10 +11,8 @@ docker compose up --build -d
 2️⃣ Otevři v prohlížeči:
 http://localhost:8080/swagger
 
-
---- EN
-
-# ClientReq API
+---
+# ClientReq API - EN
 REST API for managing client requests  
 (.NET 9 + EF Core + SQL Server + Docker)
 
